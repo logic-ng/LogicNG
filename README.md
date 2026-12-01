@@ -93,3 +93,9 @@ For a tutorial and an extensive documentation see the [LogicNG webpage](https://
 The library is released under the Apache License and therefore is free to use in any private, educational, or commercial projects. Commercial support is
 available through the German company [BooleWorks GmbH](http://www.booleworks.com) - the company behind LogicNG. Please contact Christoph Zengler at
 christoph@logicng.org for further details.
+
+## Funding
+
+LogicNG development is funded by the European Union - NextGenerationEU via the [SofDCar project](https://sofdcar.de/):
+
+<a href="https://www.sofdcar.de"><img src="https://github.com/booleworks/logicng-core/blob/main/doc/logo/bmwk.png" alt="logo" width="200"></a>
